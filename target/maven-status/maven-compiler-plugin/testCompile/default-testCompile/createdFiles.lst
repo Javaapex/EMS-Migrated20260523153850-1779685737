@@ -1,1 +1,10 @@
+com\employee\system\controller\PerformanceGoalControllerTest.class
 com\employee\system\SystemApplicationTests.class
+com\employee\system\controller\KPIControllerTest.class
+com\employee\system\controller\ManagerFeedbackControllerTest.class
+com\employee\system\controller\AttendanceControllerTest.class
+com\employee\system\MigrationSmokeTest.class
+com\employee\system\controller\DocumentControllerTest.class
+com\employee\system\controller\PerformanceReviewControllerTest.class
+com\employee\system\controller\EmployeeControllerTest.class
+com\employee\system\controller\LeaveControllerTest.class
